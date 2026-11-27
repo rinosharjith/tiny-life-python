@@ -39,3 +39,11 @@ python tiny_life.py
 ## Purpose
 
 This project was created to practice Python fundamentals through a simple and interactive game.
+
+
+
+## Gameplay Screenshot
+
+Here is Tiny Life running in the Python terminal.
+
+![Tiny Life gameplay screenshot](tiny-life-demo.png)
